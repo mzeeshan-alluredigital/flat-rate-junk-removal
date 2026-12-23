@@ -1,0 +1,35 @@
+/* Approved Option 1 inventory gallery. Original page copy and icons retained. */
+.premium-item-gallery{background:#faf7f3}
+.premium-item-gallery :is(.appliance-items-heading,.service-devices-lead){margin-bottom:40px}
+.premium-item-gallery :is(.appliance-items-grid,.service-device-grid){display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin:0;padding:28px 0;list-style:none;border:1px solid #f0ece5;border-radius:20px;background:#fffdfa;box-shadow:0 12px 32px #173d2809;overflow:hidden}
+.premium-item-gallery :is(.appliance-item,.service-device-grid li){position:relative;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;gap:22px;min-height:270px;margin:0;padding:16px 16px 34px;border:0;border-radius:0;background:transparent;text-align:center;font-family:Manrope,Arial,sans-serif;font-size:20px;font-weight:800;line-height:1.4;color:#173d28;grid-column:auto}
+.premium-item-gallery :is(.appliance-item,.service-device-grid li):not(:nth-child(5n)){border-right:1px solid #e8e5df}
+.premium-item-gallery :is(.appliance-item,.service-device-grid li):after{content:'';position:absolute;bottom:10px;left:calc(50% - 18px);width:36px;height:4px;border-radius:4px;background:#fd9a01}
+.premium-item-gallery .gallery-icon{width:136px;height:136px;flex:0 0 136px;display:grid;place-items:center;border-radius:50%;background:#f0f5e9}
+.premium-item-gallery .gallery-icon svg{width:88px!important;height:88px!important;flex:none!important;fill:none;stroke:#278b40;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.premium-item-gallery .gallery-icon .icon-accent{stroke:#fd9a01}
+.premium-item-gallery .appliance-item h3{font-size:20px;font-weight:800;color:#173d28;margin:0}
+.premium-item-gallery .appliance-items-note{margin-top:32px;padding:28px 32px;gap:24px;border:0;border-radius:16px;background:#173d28}
+.premium-item-gallery .appliance-items-note>svg{width:48px;height:48px;flex:0 0 48px;padding:12px;border-radius:50%;background:#fd9a01;stroke:#fff;stroke-width:3}
+.premium-item-gallery .appliance-items-note p{color:#fff;font-size:var(--home-body-size);line-height:1.65}
+.premium-item-gallery .service-section-actions{margin-top:30px}
+.premium-item-gallery .service-section-actions .button{border-radius:8px;gap:14px}
+.premium-item-gallery .service-section-actions svg{width:22px;height:22px;flex:0 0 22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.premium-item-gallery .service-device-grid li:nth-child(n+6){border-top:1px solid #e8e5df;padding-top:28px}
+@media(max-width:1100px){.premium-item-gallery .gallery-icon{width:110px;height:110px;flex-basis:110px}.premium-item-gallery .gallery-icon svg{width:72px!important;height:72px!important}.premium-item-gallery :is(.appliance-item,.service-device-grid li){min-height:245px;padding-left:10px;padding-right:10px;font-size:17px}.premium-item-gallery .appliance-item h3{font-size:17px}}
+@media(max-width:900px){.premium-item-gallery :is(.appliance-items-grid,.service-device-grid){grid-template-columns:repeat(3,minmax(0,1fr));padding:16px 0}.premium-item-gallery :is(.appliance-item,.service-device-grid li):not(:nth-child(5n)){border-right:0}.premium-item-gallery :is(.appliance-item,.service-device-grid li):not(:nth-child(3n)){border-right:1px solid #e8e5df}.premium-item-gallery :is(.appliance-item,.service-device-grid li):nth-child(n+4){border-top:1px solid #e8e5df;padding-top:24px}.premium-item-gallery .appliance-items-note{padding:24px;gap:18px}.premium-item-gallery .appliance-items-note p{font-size:16px}}
+@media(max-width:520px){.premium-item-gallery :is(.appliance-items-grid,.service-device-grid){grid-template-columns:repeat(2,minmax(0,1fr));border-radius:14px}.premium-item-gallery :is(.appliance-item,.service-device-grid li){min-height:220px;gap:16px;padding:18px 10px 34px;flex-direction:column}.premium-item-gallery :is(.appliance-item,.service-device-grid li):not(:nth-child(3n)){border-right:0}.premium-item-gallery :is(.appliance-item,.service-device-grid li):nth-child(odd){border-right:1px solid #e8e5df}.premium-item-gallery :is(.appliance-item,.service-device-grid li):nth-child(n+3){border-top:1px solid #e8e5df}.premium-item-gallery :is(.appliance-item,.service-device-grid li):last-child:nth-child(odd){grid-column:1/-1;border-right:0}.premium-item-gallery .appliance-items-note{align-items:flex-start;padding:22px 18px;gap:14px;border-radius:12px}.premium-item-gallery .appliance-items-note>svg{width:34px;height:34px;flex-basis:34px;padding:8px;margin-top:2px}.premium-item-gallery .appliance-item h3{font-size:16px}}
+
+/* Continuous left-to-right electronics gallery. Duplicate is visual only. */
+.premium-item-gallery .electronics-gallery-window{width:100%;overflow:hidden;border:1px solid #f0ece5;border-radius:20px;background:#fffdfa;box-shadow:0 12px 32px #173d2809}
+.premium-item-gallery .electronics-gallery-window:focus-visible{outline:2px solid #278b40;outline-offset:5px}
+.premium-item-gallery .electronics-gallery-track{display:flex;width:max-content;animation:electronics-gallery-drift 84s linear infinite;will-change:transform}
+.premium-item-gallery .electronics-gallery-window .service-device-grid{display:flex;flex:none;width:max-content;padding:28px 0;margin:0;border:0;border-radius:0;box-shadow:none;background:transparent;overflow:visible}
+.premium-item-gallery .electronics-gallery-window .service-device-grid li{flex:0 0 250px;width:250px;min-height:280px;padding:16px 20px 34px;border:0;border-right:1px solid #e8e5df;grid-column:auto}
+.premium-item-gallery .electronics-gallery-window .gallery-icon svg{stroke-width:unset}
+.premium-item-gallery .electronics-gallery-window .gallery-icon{flex:0 0 136px;width:136px;height:136px}
+.premium-item-gallery .electronics-gallery-window:is(:hover,:focus-within) .electronics-gallery-track{animation-play-state:paused}
+@keyframes electronics-gallery-drift{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+@media(max-width:900px){.premium-item-gallery .electronics-gallery-window .service-device-grid li{flex-basis:220px;width:220px;font-size:17px;min-height:260px}.premium-item-gallery .electronics-gallery-window .gallery-icon{flex-basis:120px;width:120px;height:120px}.premium-item-gallery .electronics-gallery-track{animation-duration:90s}}
+@media(max-width:520px){.premium-item-gallery .electronics-gallery-window{border-radius:14px}.premium-item-gallery .electronics-gallery-window .service-device-grid{padding:18px 0}.premium-item-gallery .electronics-gallery-window .service-device-grid li{flex-basis:190px;width:190px;min-height:245px;font-size:16px}.premium-item-gallery .electronics-gallery-window .gallery-icon{flex-basis:110px;width:110px;height:110px}}
+@media(prefers-reduced-motion:reduce){.premium-item-gallery .electronics-gallery-track{animation:none;transform:none;will-change:auto}.premium-item-gallery .electronics-gallery-window{overflow-x:auto}.premium-item-gallery .electronics-gallery-window .service-device-grid[aria-hidden]{display:none}}

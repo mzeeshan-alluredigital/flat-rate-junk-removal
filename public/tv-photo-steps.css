@@ -1,0 +1,8 @@
+/* Relevant photography for each original TV pickup step. */
+.tv-photo-steps .service-step-grid li{display:flex;flex-direction:column;gap:0;padding:0;overflow:hidden;border-radius:16px}
+.tv-photo-steps .tv-step-photo{display:block;width:100%;aspect-ratio:1.5/1;height:auto;object-fit:cover;object-position:center 40%;border-bottom:3px solid #fd9a01}
+.tv-photo-steps .service-step-number{margin:26px 28px 20px;font-size:38px}
+.tv-photo-steps .service-step-number:after{margin-top:14px}
+.tv-photo-steps .service-step-grid li p{padding:0 28px 28px;font-size:var(--home-body-size);line-height:1.75}
+@media(max-width:900px){.tv-photo-steps .service-step-grid{grid-template-columns:1fr;gap:24px}.tv-photo-steps .tv-step-photo{aspect-ratio:1.8/1;max-height:340px;object-position:center 35%}.tv-photo-steps .service-step-grid li p{font-size:16px}.tv-photo-steps .service-step-number{font-size:32px}}
+@media(max-width:520px){.tv-photo-steps .service-step-grid li{border-radius:12px}.tv-photo-steps .tv-step-photo{aspect-ratio:1.45/1;max-height:none}.tv-photo-steps .service-step-number{margin:22px 22px 18px}.tv-photo-steps .service-step-grid li p{padding:0 22px 24px}}

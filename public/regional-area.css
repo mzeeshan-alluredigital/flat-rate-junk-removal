@@ -1,0 +1,10 @@
+/* Bronx and Florida use the approved Brooklyn layouts and shared theme. */
+.regional-area-editorial{padding-top:50px;padding-bottom:50px}
+.regional-area-page .intro-copy h3,.regional-area-editorial h3{font:700 22px/1.4 Manrope,Arial,sans-serif;color:#173d28;margin:28px 0 14px}
+.regional-area-page .intro-copy ul,.regional-area-page .intro-copy ol,.regional-area-editorial ul,.regional-area-editorial ol{font-size:var(--home-body-size);line-height:1.75;color:#454d47;padding-left:24px;margin:0 0 28px}
+.regional-area-page li+li{margin-top:10px}
+.regional-area-page .service-cinematic h3{font:700 22px/1.4 Manrope,Arial,sans-serif;margin:0;color:#fff}
+.regional-area-page .service-cinematic ul,.regional-area-page .service-cinematic ol{font-size:var(--home-body-size);line-height:1.75;color:#f3f5ec;margin:0;padding-left:24px}
+.regional-area-page .closing-cta-description{max-width:580px}
+.regional-area-page .brooklyn-call p+p{margin-top:18px}
+@media(max-width:900px){.regional-area-editorial{padding-top:25px;padding-bottom:25px}}

@@ -1,0 +1,9 @@
+.office-word-marquee{overflow:hidden;background:white;padding:48px 0;color:#b9c4bb}
+.office-word-track{display:flex;width:max-content;animation:officeWords 44s linear infinite}
+.office-word-track>span{flex:none;white-space:nowrap;font-family:Manrope,Arial,sans-serif;font-weight:800;font-size:clamp(42px,6.8vw,120px);line-height:1.2;letter-spacing:-.045em}
+.office-word-track i{font-style:normal;color:var(--orange);font-size:.65em;vertical-align:middle;margin:0 32px}
+.office-word-marquee:hover .office-word-track{animation-play-state:paused}
+@keyframes officeWords{to{transform:translateX(-50%)}}
+@media(max-width:900px){.office-word-marquee{padding:30px 0}}
+@media(max-width:600px){.office-word-marquee{padding:25px 0}}
+@media(prefers-reduced-motion:reduce){.office-word-track{animation:none}}

@@ -1,0 +1,16 @@
+/* Homepage cinematic design, carrying each service's original final-section copy. */
+.service-cinematic .office-cinema-copy h2{font-size:var(--home-h2-size);line-height:1.14;letter-spacing:-1.5px}
+.service-cinematic .office-cinema-inner{grid-template-columns:minmax(0,1.8fr) minmax(170px,1fr);gap:64px}
+.service-cinematic .service-cinematic-copy{display:flex;flex-direction:column;gap:22px}
+.service-cinematic .service-cinematic-copy p{font-size:var(--home-body-size);line-height:1.75;margin:0;color:#f3f5ec;max-width:72ch}
+.service-cinematic .service-cinematic-copy a{color:#ffba4d;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+.service-cinematic .office-cinema-actions .button{font-size:18px;min-height:58px;padding:15px 24px;gap:16px}
+.service-cinematic .office-cinema-actions svg{width:22px;height:22px;flex:0 0 22px}
+@media(max-width:1100px){.service-cinematic .office-cinema-inner{gap:36px}.service-cinematic .office-cinema-actions .button{font-size:16px;padding:14px 18px}}
+@media(max-width:900px){.service-cinematic .office-cinema-copy h2{letter-spacing:-1px}.service-cinematic .service-cinematic-copy p{font-size:16px}.service-cinematic .office-cinema-inner{grid-template-columns:minmax(0,1fr) 140px;gap:30px}.service-cinematic .office-cinema-actions .button{min-height:56px}}
+@media(max-width:600px){.service-cinematic .office-cinema-inner{grid-template-columns:1fr;gap:36px}.service-cinematic .office-cinema-copy h2{font-size:30px}.service-cinematic .office-cinema-actions .button{width:100%;font-size:16px;padding:14px 16px}}
+
+/* Blend the statistics surround into its preceding service section. */
+.service-cinematic{background:#fff;padding-top:50px}
+.service-assurance+.service-cinematic,.service-introduction+.service-cinematic{background:#faf6f3}
+.premium-item-gallery+.service-cinematic{background:#faf7f3}

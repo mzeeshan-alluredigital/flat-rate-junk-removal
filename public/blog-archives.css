@@ -1,0 +1,8 @@
+.filtered-blog-page .blog-heading h1{font-size:clamp(36px,5vw,76px);letter-spacing:-.045em;line-height:1.12;overflow-wrap:anywhere}
+.filtered-blog-page .blog-heading{gap:30px}
+.filtered-blog-page .blog-hero{padding-bottom:50px}
+.filtered-blog-page .blog-archive{padding-top:50px;padding-bottom:100px}
+.filtered-blog-page .office-word-marquee{padding-top:50px!important;padding-bottom:50px!important}
+.blog-date-link{display:inline-block;text-decoration:none}.blog-date-link:hover time{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:900px){.filtered-blog-page .blog-hero{padding-bottom:25px}.filtered-blog-page .blog-archive{padding-top:25px;padding-bottom:50px}.filtered-blog-page .office-word-marquee{padding-top:30px!important;padding-bottom:30px!important}}
+@media(max-width:520px){.filtered-blog-page .blog-heading{gap:15px}.filtered-blog-page .blog-heading>span{display:none}}

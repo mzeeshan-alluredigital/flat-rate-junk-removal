@@ -1,0 +1,10 @@
+.arizona-service-cards{padding:50px var(--page-gutter);background:#faf6f3}
+.arizona-service-cards h3{font:700 24px/1.35 Manrope,Arial,sans-serif;color:#173d28;margin:0 0 18px}
+.arizona-service-cards p,.area-pricing-description{font-size:var(--home-body-size);line-height:1.75;color:#454d47;margin:0}
+.arizona-editorial{padding-top:50px;padding-bottom:50px}
+.arizona-editorial .arizona-process-image{object-fit:contain;background:#fff;height:auto;min-height:200px}
+.arizona-editorial ul{font-size:var(--home-body-size);line-height:1.75;color:#454d47;padding-left:22px}
+.arizona-page .closing-cta-description{max-width:580px}
+@media(max-width:900px){.arizona-service-cards,.arizona-editorial{padding-top:25px;padding-bottom:25px}}
+
+.arizona-process-steps{list-style:none;padding:0!important}.arizona-process-steps li{padding:14px 0 14px 30px;border-bottom:1px solid #dce5d8;position:relative}.arizona-process-steps li:before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}

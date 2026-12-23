@@ -1,0 +1,11 @@
+/* Balance the original disposal copy with a real service photograph. */
+.hot-tub-disposal .hot-tub-disposal-layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:64px;align-items:center}
+.hot-tub-disposal-copy{min-width:0}
+.hot-tub-disposal .service-recycling-grid{display:block}
+.hot-tub-disposal .service-recycling-card{max-width:none;padding:28px}
+.hot-tub-disposal h2{margin-bottom:30px}
+.hot-tub-disposal-photo{margin:0;min-width:0;position:relative;border-radius:18px;overflow:hidden;border-bottom:5px solid #fd9a01;background:#faf6f3;align-self:stretch;min-height:420px}
+.hot-tub-disposal-photo img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+@media(max-width:1200px){.hot-tub-disposal .hot-tub-disposal-layout{gap:36px;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}}
+@media(max-width:900px){.hot-tub-disposal .hot-tub-disposal-layout{grid-template-columns:1fr;gap:30px}.hot-tub-disposal-photo{min-height:0;aspect-ratio:4/3;max-height:560px}.hot-tub-disposal .service-recycling-card{padding:26px}}
+@media(max-width:520px){.hot-tub-disposal-photo{aspect-ratio:1/1;border-radius:12px}.hot-tub-disposal .service-recycling-card{padding:22px}}

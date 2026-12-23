@@ -1,0 +1,25 @@
+/* Independent edge spacing based on the adjacent sections' visible backgrounds. */
+.service-page main>[data-space-top="50"]{--edge-top:50px}
+.service-page main>[data-space-top="100"]{--edge-top:100px}
+.service-page main>[data-space-bottom="50"]{--edge-bottom:50px}
+.service-page main>[data-space-bottom="100"]{--edge-bottom:100px}
+.service-page main>[data-space-top]{padding-top:var(--edge-top)!important;padding-bottom:var(--edge-bottom)!important;margin-top:0!important;margin-bottom:0!important}
+/* Composite sections keep their image/road surfaces at the bottom edge. */
+.service-page main>.service-cinematic[data-space-top]{padding-bottom:0!important}
+.service-page .service-cinematic .office-cinema-inner{padding-bottom:var(--edge-bottom)!important}
+.service-page main>.unified-quote .closing-cta-inner{padding-top:0!important;padding-bottom:0!important}
+.service-page main>.unified-quote .closing-cta-boroughs{margin-top:40px}
+.service-page main>.haul-banner[data-space-top]{padding-top:0!important;padding-bottom:0!important}
+.service-page main>.haul-banner .haul-banner-stage{padding-top:var(--edge-top)!important;padding-bottom:var(--edge-bottom)!important}
+@media(max-width:900px){
+ .service-page main>[data-space-top="50"]{--edge-top:25px}
+ .service-page main>[data-space-top="100"]{--edge-top:50px}
+ .service-page main>[data-space-bottom="50"]{--edge-bottom:25px}
+ .service-page main>[data-space-bottom="100"]{--edge-bottom:50px}
+ .service-page main>.unified-quote .closing-cta-boroughs{margin-top:28px}
+}
+
+/* Explicit service-page exceptions: flush hero, compact word marquee. */
+.service-page main>.appliance-hero[data-space-top]{padding-top:0!important;padding-bottom:0!important}
+.service-page main>.office-word-marquee[data-space-top]{padding-top:50px!important;padding-bottom:50px!important}
+@media(max-width:900px){.service-page main>.office-word-marquee[data-space-top]{padding-top:30px!important;padding-bottom:30px!important}}

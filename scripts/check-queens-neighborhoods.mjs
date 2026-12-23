@@ -1,0 +1,33 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { parse } from 'parse5';
+import neighborhoods from '../src/queens-neighborhoods.json' with {type:'json'};
+import regions from '../src/areas-data.json' with {type:'json'};
+import metadata from '../src/page-meta.json' with {type:'json'};
+const walk=(node,predicate)=>{let found=[];if(predicate(node))found.push(node);for(const child of node.childNodes||[])found.push(...walk(child,predicate));return found};
+const text=n=>n.nodeName==='#text'?n.value:(n.childNodes||[]).map(text).join('');
+const attr=(n,k)=>n.attrs?.find(a=>a.name===k)?.value;
+const normalize=s=>s.replace(/\s+/g,' ').trim();
+assert.equal(Object.keys(neighborhoods).length,27);
+for(const[key,page]of Object.entries(neighborhoods)){
+ const html=fs.readFileSync(`dist${page.route}index.html`,'utf8');
+ const doc=parse(html);
+ const main=walk(doc,n=>n.tagName==='main')[0];
+ const copy=normalize(text(main));
+ assert.equal(normalize(text(walk(main,n=>n.tagName==='h1')[0])),page.title);
+ for(const p of [page.hero,...page.intro,...page.oneStop,...page.cleanouts,...page.flatFee,page.call])assert(copy.includes(normalize(p)),`${page.name}: original paragraph missing`);
+ for(const heading of [page.introTitle,page.oneStopTitle,page.cleanoutsTitle,page.flatFeeTitle,page.callTitle])assert(copy.includes(heading),`${page.name}: original heading missing`);
+ assert.equal(page.loads.length,8);
+ const tabs=walk(main,n=>attr(n,'role')==='tab');
+ assert.equal(tabs.length,8);
+ for(const load of page.loads)for(const value of [load.title,load.description,load.note,...load.examples])assert(copy.includes(value),`${page.name}: load content missing`);
+ assert.equal(walk(main,n=>attr(n,'role')==='tabpanel').filter(n=>!n.attrs?.some(a=>a.name==='hidden')).length,1);
+ const serviceCards=walk(main,n=>attr(n,'class')==='brooklyn-service-links')[0];
+ assert.equal(walk(serviceCards,n=>n.tagName==='a').length,19);
+ const directoryItem=regions[0].groups[1].items.find(x=>x.name===page.name);
+ assert.equal(directoryItem.href,page.route);
+ for(const alias of metadata[key].aliases)assert.equal(fs.readFileSync(`dist${alias}index.html`,'utf8'),html);
+ assert.equal(attr(walk(main,n=>attr(n,'data-borough')==='queens')[0],'aria-pressed'),'true');
+ console.log(`✓ ${page.name}: original copy, eight prices, service links, directory destination and legacy URL`);
+}
+console.log('✓ All 27 Queens neighborhood pages verified');

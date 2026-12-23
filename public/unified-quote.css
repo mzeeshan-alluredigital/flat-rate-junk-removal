@@ -1,0 +1,26 @@
+/* One quote destination, combining the existing form and branded truck CTA. */
+.unified-quote{scroll-margin-top:110px}
+.unified-quote .closing-cta-inner{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:72px;align-items:center;padding-top:100px;padding-bottom:70px}
+.unified-quote .closing-cta-copy{min-width:0}
+.unified-quote .closing-cta-description{max-width:580px;margin-bottom:24px}
+.unified-quote .quote-form-wrap{color:#163c27;background:#f9fbf7;border-top-color:#fd9a01;align-self:center;box-shadow:0 24px 70px #0002}
+.unified-quote .quote-contact{margin-top:26px;padding-top:20px;border-top-color:#ffffff26;border-bottom:0;padding-bottom:0}
+.unified-quote .quote-contact>a{color:#fff}
+.unified-quote .quote-contact>a>span,.unified-quote .quote-contact p{color:#d4e2d6}
+.unified-quote .quote-contact strong{font-size:28px}
+.unified-quote .quote-contact .quote-email{font-size:16px;color:#e4eddf;overflow-wrap:anywhere}
+.unified-quote .quote-location{margin-top:22px;padding-top:0}
+.unified-quote .quote-location p{color:#fff;font-size:16px}
+.unified-quote .quote-location p span{color:#d4e2d6}
+.unified-quote .quote-location svg{stroke:#fd9a01}
+.unified-quote .closing-cta-scene{padding-top:20px;margin-top:8px;max-width:440px}
+.unified-quote .closing-cta-scene>img{width:100%;margin:0;height:auto;filter:drop-shadow(0 18px 12px #0003)}
+.unified-quote .closing-cta-service{justify-content:center;font-size:16px;margin-top:8px;padding:0}
+.unified-quote .quote-form-heading>p,.unified-quote .quote-step-hint{color:#626d64}
+@media(max-width:1200px){.unified-quote .closing-cta-inner{gap:40px;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}.unified-quote .quote-form-wrap{padding:26px}}
+@media(max-width:900px){.unified-quote .closing-cta-inner{grid-template-columns:1fr;gap:36px;padding-top:50px;padding-bottom:35px}.unified-quote .closing-cta-scene{max-width:360px;margin:20px auto 0;padding-top:0}.unified-quote .closing-cta-copy h2{margin-bottom:22px}.unified-quote .quote-form-wrap{width:100%}.unified-quote .quote-contact strong{font-size:26px}}
+@media(max-width:520px){.unified-quote .quote-form-wrap{padding:24px 20px}.unified-quote .closing-cta-scene{max-width:300px}.unified-quote .quote-service-grid{grid-template-columns:1fr}.unified-quote .closing-cta-inner{gap:30px}.unified-quote .closing-cta-description{font-size:16px}}
+.unified-quote .quote-contact{margin-top:20px;padding-top:16px}
+.unified-quote .quote-contact p{margin:0 0 10px}
+.unified-quote .closing-cta-scene{max-width:390px}
+.unified-quote .closing-cta-copy .quote-location{margin-top:20px}

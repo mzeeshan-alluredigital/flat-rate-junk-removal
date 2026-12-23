@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Flat Rate Junk Removal | Brooklyn Based. NYC Wide.</title>
+    <meta
+      name="description"
+      content="Brooklyn-based Flat Rate Junk Removal serves New York City. Simple flat-rate junk removal with a two-person crew. Call (800) 299-5865."
+    />
+    <link
+      rel="icon"
+      href="https://flatrate-junkremoval.com/wp-content/uploads/2017/07/logo-1.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css?v=85" />
+    <link rel="stylesheet" href="/unified-quote.css?v=87" />
+    <style>
+      .skyline-home {
+        --skyline-nav-height: 95px;
+      }
+      .skyline-home .site-header:not(.is-sticky) {
+        background: transparent;
+        backdrop-filter: none;
+        box-shadow: none;
+        border-bottom-color: transparent;
+      }
+      .skyline-home .hero {
+        margin-top: calc(-1 * var(--skyline-nav-height));
+      }
+      .skyline-home .hero-scroll-stage {
+        padding-top: var(--skyline-nav-height);
+        background: #f7eeec url("/assets/home-skyline-brooklyn-bridge.webp")
+          center bottom / cover no-repeat;
+      }
+      .skyline-home .hero-sticky-copy,
+      .skyline-home .hero-scroll-stage .hero-scene {
+        background: transparent;
+      }
+      .skyline-home .hero-cinematic-title {
+        opacity: 0.76;
+        -webkit-mask-image: linear-gradient(
+          to bottom,
+          #000 16%,
+          rgba(0, 0, 0, 0.72) 48%,
+          transparent 98%
+        );
+        mask-image: linear-gradient(
+          to bottom,
+          #000 16%,
+          rgba(0, 0, 0, 0.72) 48%,
+          transparent 98%
+        );
+      }
+
+      @media (max-width: 1024px) {
+        .skyline-home {
+          --skyline-nav-height: 85px;
+        }
+      }
+    </style>
+    <link rel="stylesheet" href="/home-introduction.css?v=93" />
+    <link rel="stylesheet" href="/home-services-slider.css?v=95" />
+    <link rel="stylesheet" href="/office-cinematic.css?v=96" />
+  </head>
+  <body class="skyline-home">
+    <div id="root" style="display: contents"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

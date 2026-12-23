@@ -1,0 +1,15 @@
+/* Option 7 is scoped only to the Appliance Removal value section. */
+.appliance-value.value-photo-section{position:relative;isolation:isolate;background:#fbf9f5;overflow:hidden}
+.value-photo-section:before{content:'';position:absolute;inset:0;z-index:-2;background-image:url('/assets/home-introduction-truck.webp');background-size:cover;background-repeat:no-repeat;background-position:center center}
+.value-photo-section:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg, #081f15eb 0%, #0c281cd1 38%, #0c281c77 70%, #0c281c88 100%)}
+.value-photo-section .value-photo-panel{width:55%;max-width:800px;padding:clamp(28px,3.2vw,54px);border-radius:16px;border-left:8px solid #fd9a01;background:#fbf9f5;box-shadow:0 20px 60px #071e1a26;display:flex;flex-direction:column;gap:26px}
+.value-photo-section h2{font-family:Manrope,Arial,sans-serif;font-size:var(--home-h2-size);font-weight:800;line-height:1.14;letter-spacing:-1.5px;margin:0}
+.value-photo-section p{font-size:var(--home-body-size);line-height:1.75;margin:0}
+.value-photo-section :is(.value-photo-fees,.value-photo-contact){padding-top:24px;border-top:1px solid #173d2826}
+.value-photo-section .value-photo-fees p{font-weight:600;color:#173d28}
+.value-photo-section .value-photo-contact a{color:#278b40;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+.value-photo-section .service-section-actions{width:100%;margin:0;gap:14px;max-width:none}
+.value-photo-section .service-section-actions .button{font-size:16px;min-height:58px;padding:15px 20px}
+@media(max-width:1100px){.value-photo-section .value-photo-panel{width:62%;padding:30px;gap:24px}.value-photo-section:before{background-position:center center}.value-photo-section .service-section-actions .button{flex:1 1 210px}}
+@media(max-width:900px){.appliance-value.value-photo-section{padding-bottom:50px}.value-photo-section:before{background-size:cover;background-position:center center}.value-photo-section:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg, #081f15eb 0%, #0c281cd1 38%, #0c281c77 70%, #0c281c88 100%)}.value-photo-section .value-photo-inner{padding-top:320px}.value-photo-section .value-photo-panel{width:100%;max-width:none;padding:32px;border-left-width:6px}.value-photo-section h2{letter-spacing:-1px}.value-photo-section p{font-size:16px}.value-photo-section .service-section-actions .button{min-height:56px}}
+@media(max-width:520px){.value-photo-section .value-photo-inner{padding-top:240px}.value-photo-section:before{background-size:cover;background-position:center center}.value-photo-section .value-photo-panel{padding:26px 22px;gap:22px;border-radius:12px}.value-photo-section h2{font-size:30px}.value-photo-section :is(.value-photo-fees,.value-photo-contact){padding-top:22px}.value-photo-section .service-section-actions .button{flex:0 0 auto;width:100%;padding:14px 16px}.value-photo-section:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg, #081f15eb 0%, #0c281cd1 38%, #0c281c77 70%, #0c281c88 100%)}}
